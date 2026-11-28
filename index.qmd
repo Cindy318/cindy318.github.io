@@ -1,0 +1,16 @@
+---
+title: "Tieli Huang"
+about:
+  template: trestles
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:dolliehuang@gmail.com
+    - icon: github
+      text: GitHub
+      href: https://github.com/Cindy318
+---
+
+I am a PhD candidate in Political Science at the University of Massachusetts Amherst, specializing in international relations, political communication, and international institutions.
+
+My research examines how Chinese diplomatic concepts of world order—including the *Community of Shared Future for Mankind*, *New Type of International Relations*, and the *Global Development Initiative*—become institutionalized across multilateral organizations.

@@ -1,0 +1,10 @@
+---
+title: "Teaching"
+listing:
+  contents:
+    - "*.qmd"
+    - "!index.qmd"
+  type: default
+---
+
+Course materials, syllabi, and discussion section resources from the University of Massachusetts Amherst.

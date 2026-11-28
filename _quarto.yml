@@ -1,0 +1,42 @@
+project:
+  type: website
+
+website:
+  title: "Tieli Huang"
+  site-url: "https://cindy318.github.io"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research/index.qmd
+        text: Research
+      - href: teaching/index.qmd
+        text: Teaching
+      - href: lab-notes/index.qmd
+        text: Lab Notes
+      - href: cv/index.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/Cindy318
+      - icon: rss
+        href: lab-notes/index.xml
+  sidebar:
+    - id: research
+      title: "Research"
+      style: "docked"
+      contents:
+        - research/index.qmd
+        - auto: "research/*.qmd"
+    - id: teaching
+      title: "Teaching"
+      style: "docked"
+      contents:
+        - teaching/index.qmd
+        - auto: "teaching/*.qmd"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true

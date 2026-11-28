@@ -1,0 +1,10 @@
+---
+title: "Research"
+listing:
+  contents:
+    - "*.qmd"
+    - "!index.qmd"
+  type: default
+---
+
+Working papers, dissertation research, and replication materials.

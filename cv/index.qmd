@@ -1,0 +1,5 @@
+---
+title: "Curriculum Vitae"
+---
+
+Education, working papers, conference presentations, grants, and teaching experience.
