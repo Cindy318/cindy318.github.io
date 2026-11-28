@@ -1,20 +1,64 @@
 ---
-title: "Tieli Huang"
-about:
-  template: trestles
-  links:
-    - icon: envelope
-      text: Email
-      href: mailto:tielihuang@umass.edu
-    - icon: github
-      text: GitHub
-      href: https://github.com/Cindy318
+pagetitle: "Tieli Huang"
+toc: false
 ---
 
-I am a PhD candidate in the Department of Political Science at the University of Massachusetts Amherst, specializing in international relations, international institutions, and political communication. I expect to complete my doctorate in May 2027.
+::: {.columns}
 
-My dissertation examines how China promotes and institutionalizes concepts of world order—including the *Community of Shared Future for Mankind* (CSFM), *New Type of International Relations* (NTIR), and the *Global Development Initiative* (GDI)—across multilateral organizations. Combining an original four-point ordinal scale of institutional depth with computational text analysis in R and Python, I trace when and why diplomatic rhetoric moves beyond unilateral statements to become embedded in international institutional frameworks.
+::: {.column width="32%"}
+![](profile.jpg){width=220px style="border-radius: 8px; margin-bottom: 1rem;"}
 
-Prior to joining UMass Amherst, I earned an MA in Political Communication and a BA in Journalism and Communication. At UMass Amherst, I have taught discussion sections across courses in World Politics, Comparative Politics, U.S. Foreign Policy, and Political Theory.
+## Tieli Huang
 
-**Contact:** [tielihuang@umass.edu](mailto:tielihuang@umass.edu)
+Ph.D. Candidate (ABD)  
+Department of Political Science  
+University of Massachusetts Amherst  
+
+[tielihuang@umass.edu](mailto:tielihuang@umass.edu)  
+[Curriculum Vitae](cv/cv_nov_27_26.pdf){download="Tieli_Huang_CV.pdf"} · [GitHub](https://github.com/Cindy318)
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="64%"}
+Welcome! I am a Ph.D. candidate in the Department of Political Science at the University of Massachusetts Amherst (expected May 2027), specializing in international norm governance and international institutions.
+
+My dissertation, *Chinese Concepts of World Order: From Rhetoric to Institutionalization*, explains variation in how China’s alternative global governance concepts are adopted and adapted across multilateral venues. I trace when and how state-promoted diplomatic rhetoric becomes embedded in international institutions.
+
+I hold an M.A. in Political Communication from East China Normal University and a B.A. in Journalism and Communication from Heilongjiang University. During 2016–2017, I was an exchange student at Kyushu University in Fukuoka, Japan.
+
+You can download my CV (updated November 2026) [here](cv/cv_nov_27_26.pdf){download="Tieli_Huang_CV.pdf"}.
+:::
+
+:::
+
+---
+
+### Dissertation Research
+
+1. **Chinese Concepts of World Order: From Rhetoric to Institutionalization** *(Defense Expected: March 2027)*  
+   Committee: MJ Peterson (Chair), Ka Zeng, Stephen R. Platt
+
+   <details>
+   <summary>Abstract</summary>
+   This dissertation examines the extent to which Beijing's alternative global governance concepts have been adopted and adapted across multilateral venues. The project empirically traces how these initiatives are reshaping the U.S.-led liberal international order.
+   </details>
+
+---
+
+### Work in Progress
+
+1. **Same Venue, Different Depths? Tracking Chinese Diplomatic Concepts across UN Bodies** *(2026, Manuscript in preparation)*
+
+   <details>
+   <summary>Abstract</summary>
+   Abstract forthcoming.
+   </details>
+
+2. **China's "New Types of International Relations" in World Politics** *(2026, Manuscript in preparation)*
+
+   <details>
+   <summary>Abstract</summary>
+   Abstract forthcoming.
+   </details>
