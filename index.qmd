@@ -5,12 +5,16 @@ about:
   links:
     - icon: envelope
       text: Email
-      href: mailto:dolliehuang@gmail.com
+      href: mailto:tielihuang@umass.edu
     - icon: github
       text: GitHub
       href: https://github.com/Cindy318
 ---
 
-I am a PhD candidate in Political Science at the University of Massachusetts Amherst, specializing in international relations, political communication, and international institutions.
+I am a PhD candidate in the Department of Political Science at the University of Massachusetts Amherst, specializing in international relations, international institutions, and political communication. I expect to complete my doctorate in May 2027.
 
-My research examines how Chinese diplomatic concepts of world order—including the *Community of Shared Future for Mankind*, *New Type of International Relations*, and the *Global Development Initiative*—become institutionalized across multilateral organizations.
+My dissertation examines how China promotes and institutionalizes concepts of world order—including the *Community of Shared Future for Mankind* (CSFM), *New Type of International Relations* (NTIR), and the *Global Development Initiative* (GDI)—across multilateral organizations. Combining an original four-point ordinal scale of institutional depth with computational text analysis in R and Python, I trace when and why diplomatic rhetoric moves beyond unilateral statements to become embedded in international institutional frameworks.
+
+Prior to joining UMass Amherst, I earned an MA in Political Communication and a BA in Journalism and Communication. At UMass Amherst, I have taught discussion sections across courses in World Politics, Comparative Politics, U.S. Foreign Policy, and Political Theory.
+
+**Contact:** [tielihuang@umass.edu](mailto:tielihuang@umass.edu)
