@@ -36,8 +36,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<script src="../site_libs/quarto-listing/list.min.js"></script>
-<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -76,59 +74,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script>
 
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: [{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: [],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-  </script>
-
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -216,8 +162,15 @@ window.Quarto = {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#teaching-assistant-university-of-massachusetts-amherst" id="toc-teaching-assistant-university-of-massachusetts-amherst" class="nav-link active" data-scroll-target="#teaching-assistant-university-of-massachusetts-amherst">Teaching Assistant — University of Massachusetts Amherst</a></li>
+  <li><a href="#grader-university-of-massachusetts-amherst" id="toc-grader-university-of-massachusetts-amherst" class="nav-link" data-scroll-target="#grader-university-of-massachusetts-amherst">Grader — University of Massachusetts Amherst</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -241,17 +194,43 @@ window.Quarto = {
 </header>
 
 
-<p>Course materials, syllabi, and discussion section resources from the University of Massachusetts Amherst.</p>
+<p>At the University of Massachusetts Amherst, I have led discussion sections and graded across introductory and upper-level undergraduate courses in international relations, comparative politics, and political theory.</p>
+<section id="teaching-assistant-university-of-massachusetts-amherst" class="level2">
+<h2 class="anchored" data-anchor-id="teaching-assistant-university-of-massachusetts-amherst">Teaching Assistant — University of Massachusetts Amherst</h2>
+<ul>
+<li><strong>POLISCI 121: World Politics</strong>
+<ul>
+<li>Spring 2026 <em>(with Prof.&nbsp;K. Beall)</em></li>
+<li>Fall 2023, Spring 2024 <em>(with Prof.&nbsp;MJ Peterson)</em></li>
+<li>Fall 2021 <em>(with Prof.&nbsp;M. Loken)</em></li>
+</ul></li>
+<li><strong>POLISCI 255: U.S. Foreign Policy</strong>
+<ul>
+<li>Spring 2025 <em>(with Prof.&nbsp;MJ Peterson)</em></li>
+</ul></li>
+<li><strong>POLISCI 171: Introduction to Political Theory</strong>
+<ul>
+<li>Fall 2021, Fall 2024 <em>(with Prof.&nbsp;A. March)</em></li>
+</ul></li>
+<li><strong>POLISCI 111: Comparative Politics</strong>
+<ul>
+<li>Spring 2022 – Spring 2023 <em>(with Prof.&nbsp;T. Pachirat)</em></li>
+</ul></li>
+</ul>
+</section>
+<section id="grader-university-of-massachusetts-amherst" class="level2">
+<h2 class="anchored" data-anchor-id="grader-university-of-massachusetts-amherst">Grader — University of Massachusetts Amherst</h2>
+<ul>
+<li><strong>POLISCI 359: International Political Economy</strong>
+<ul>
+<li>Fall 2025 <em>(with Prof.&nbsp;K. Zeng)</em></li>
+</ul></li>
+</ul>
 
 
+</section>
 
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
-
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

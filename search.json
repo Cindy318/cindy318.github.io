@@ -11,7 +11,27 @@
     "href": "teaching/index.html",
     "title": "Teaching",
     "section": "",
-    "text": "Course materials, syllabi, and discussion section resources from the University of Massachusetts Amherst.\n\n\n\n\n\n\n\n\nNo matching items",
+    "text": "At the University of Massachusetts Amherst, I have led discussion sections and graded across introductory and upper-level undergraduate courses in international relations, comparative politics, and political theory.",
+    "crumbs": [
+      "Teaching"
+    ]
+  },
+  {
+    "objectID": "teaching/index.html#teaching-assistant-university-of-massachusetts-amherst",
+    "href": "teaching/index.html#teaching-assistant-university-of-massachusetts-amherst",
+    "title": "Teaching",
+    "section": "Teaching Assistant — University of Massachusetts Amherst",
+    "text": "Teaching Assistant — University of Massachusetts Amherst\n\nPOLISCI 121: World Politics\n\nSpring 2026 (with Prof. K. Beall)\nFall 2023, Spring 2024 (with Prof. MJ Peterson)\nFall 2021 (with Prof. M. Loken)\n\nPOLISCI 255: U.S. Foreign Policy\n\nSpring 2025 (with Prof. MJ Peterson)\n\nPOLISCI 171: Introduction to Political Theory\n\nFall 2021, Fall 2024 (with Prof. A. March)\n\nPOLISCI 111: Comparative Politics\n\nSpring 2022 – Spring 2023 (with Prof. T. Pachirat)",
+    "crumbs": [
+      "Teaching"
+    ]
+  },
+  {
+    "objectID": "teaching/index.html#grader-university-of-massachusetts-amherst",
+    "href": "teaching/index.html#grader-university-of-massachusetts-amherst",
+    "title": "Teaching",
+    "section": "Grader — University of Massachusetts Amherst",
+    "text": "Grader — University of Massachusetts Amherst\n\nPOLISCI 359: International Political Economy\n\nFall 2025 (with Prof. K. Zeng)",
     "crumbs": [
       "Teaching"
     ]
@@ -21,7 +41,47 @@
     "href": "research/index.html",
     "title": "Research",
     "section": "",
-    "text": "Working papers, dissertation research, and replication materials.\n\n\n\n\n\n\n\n\nNo matching items",
+    "text": "My research focuses on international norm governance and international institutions, tracing how China’s alternative concepts of global governance are adopted and adapted across multilateral venues. Methodologically, I combine automated text analysis in R and Python with quantitative and qualitative content analysis.",
+    "crumbs": [
+      "Research"
+    ]
+  },
+  {
+    "objectID": "research/index.html#dissertation",
+    "href": "research/index.html#dissertation",
+    "title": "Research",
+    "section": "Dissertation",
+    "text": "Dissertation\nChinese Concepts of World Order: From Rhetoric to Institutionalization\nDefense Expected: March 2027\nCommittee: MJ Peterson (Chair), Ka Zeng, Stephen R. Platt\nThis dissertation examines the extent to which Beijing’s alternative global governance concepts have been adopted and adapted across multilateral venues. The project empirically traces how these initiatives are reshaping the U.S.-led liberal international order.",
+    "crumbs": [
+      "Research"
+    ]
+  },
+  {
+    "objectID": "research/index.html#work-in-progress",
+    "href": "research/index.html#work-in-progress",
+    "title": "Research",
+    "section": "Work in Progress",
+    "text": "Work in Progress\n\nSame Venue, Different Depths? Tracking Chinese Diplomatic Concepts across UN Bodies (2026)\nManuscript in preparation.\n\n\nAbstract\n\nAbstract forthcoming.\n\nChina’s “New Types of International Relations” in World Politics (2026)\nManuscript in preparation.\n\n\nAbstract\n\nAbstract forthcoming.",
+    "crumbs": [
+      "Research"
+    ]
+  },
+  {
+    "objectID": "research/index.html#conference-presentations",
+    "href": "research/index.html#conference-presentations",
+    "title": "Research",
+    "section": "Conference Presentations",
+    "text": "Conference Presentations\n\n“China’s ‘Community of Shared Future for Mankind’ and Its Normative Embedding at the UN Human Rights Council”\nNortheastern Political Science Association (NPSA), Providence, RI — November 2026\nPanel: Statecraft, Mediation, and Legitimacy\n“Measuring Institutional Depth: Chinese Concepts of World Order in International Organizations”\nIPSA Work-in-Progress Sessions (IPSA-WIPS), Online — July 2026\nPanel: RC36 Reconceptualising Political Power in the Global South: Structures, Configurations, and Scalar Transformations",
+    "crumbs": [
+      "Research"
+    ]
+  },
+  {
+    "objectID": "research/index.html#grants",
+    "href": "research/index.html#grants",
+    "title": "Research",
+    "section": "Grants",
+    "text": "Grants\n\nConference Travel Grant, Department of Political Science, University of Massachusetts Amherst (2026)",
     "crumbs": [
       "Research"
     ]
