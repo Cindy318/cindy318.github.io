@@ -1,10 +1,45 @@
 ---
 title: "Research"
-listing:
-  contents:
-    - "*.qmd"
-    - "!index.qmd"
-  type: default
 ---
 
-Working papers, dissertation research, and replication materials.
+My research focuses on international norm governance and international institutions, tracing how China's alternative concepts of global governance are adopted and adapted across multilateral venues. Methodologically, I combine automated text analysis in R and Python with quantitative and qualitative content analysis.
+
+## Dissertation
+
+**Chinese Concepts of World Order: From Rhetoric to Institutionalization**  
+*Defense Expected: March 2027*  
+**Committee:** MJ Peterson (Chair), Ka Zeng, Stephen R. Platt
+
+This dissertation examines the extent to which Beijing's alternative global governance concepts have been adopted and adapted across multilateral venues. The project empirically traces how these initiatives are reshaping the U.S.-led liberal international order.
+
+## Work in Progress
+
+1. **Same Venue, Different Depths? Tracking Chinese Diplomatic Concepts across UN Bodies** *(2026)*  
+   Manuscript in preparation.
+
+   <details>
+   <summary>Abstract</summary>
+   Abstract forthcoming.
+   </details>
+
+2. **China's "New Types of International Relations" in World Politics** *(2026)*  
+   Manuscript in preparation.
+
+   <details>
+   <summary>Abstract</summary>
+   Abstract forthcoming.
+   </details>
+
+## Conference Presentations
+
+* **"China's 'Community of Shared Future for Mankind' and Its Normative Embedding at the UN Human Rights Council"**  
+  Northeastern Political Science Association (NPSA), Providence, RI — November 2026  
+  *Panel: Statecraft, Mediation, and Legitimacy*
+
+* **"Measuring Institutional Depth: Chinese Concepts of World Order in International Organizations"**  
+  IPSA Work-in-Progress Sessions (IPSA-WIPS), Online — July 2026  
+  *Panel: RC36 Reconceptualising Political Power in the Global South: Structures, Configurations, and Scalar Transformations*
+
+## Grants
+
+* **Conference Travel Grant**, Department of Political Science, University of Massachusetts Amherst (2026)

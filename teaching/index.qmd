@@ -1,10 +1,26 @@
 ---
 title: "Teaching"
-listing:
-  contents:
-    - "*.qmd"
-    - "!index.qmd"
-  type: default
 ---
 
-Course materials, syllabi, and discussion section resources from the University of Massachusetts Amherst.
+At the University of Massachusetts Amherst, I have led discussion sections and graded across introductory and upper-level undergraduate courses in international relations, comparative politics, and political theory.
+
+## Teaching Assistant — University of Massachusetts Amherst
+
+* **POLISCI 121: World Politics**
+  * Spring 2026 *(with Prof. K. Beall)*
+  * Fall 2023, Spring 2024 *(with Prof. MJ Peterson)*
+  * Fall 2021 *(with Prof. M. Loken)*
+
+* **POLISCI 255: U.S. Foreign Policy**
+  * Spring 2025 *(with Prof. MJ Peterson)*
+
+* **POLISCI 171: Introduction to Political Theory**
+  * Fall 2021, Fall 2024 *(with Prof. A. March)*
+
+* **POLISCI 111: Comparative Politics**
+  * Spring 2022 – Spring 2023 *(with Prof. T. Pachirat)*
+
+## Grader — University of Massachusetts Amherst
+
+* **POLISCI 359: International Political Economy**
+  * Fall 2025 *(with Prof. K. Zeng)*
