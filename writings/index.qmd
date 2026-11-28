@@ -1,0 +1,10 @@
+---
+title: "Writings"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+Essays, analytical memos, and working drafts.

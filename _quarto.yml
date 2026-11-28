@@ -12,15 +12,13 @@ website:
         text: Research
       - href: teaching/index.qmd
         text: Teaching
-      - href: lab-notes/index.qmd
-        text: Lab Notes
+      - href: writings/index.qmd
+        text: Writings
       - href: cv/index.qmd
         text: CV
     right:
       - icon: github
         href: https://github.com/Cindy318
-      - icon: rss
-        href: lab-notes/index.xml
   sidebar:
     - id: research
       title: "Research"
