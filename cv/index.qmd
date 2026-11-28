@@ -2,6 +2,4 @@
 title: "Curriculum Vitae"
 ---
 
-[Download PDF CV](cv_nov_27_26.pdf){.btn .btn-primary}
-
-<iframe src="cv_nov_27_26.pdf" width="100%" height="800px" style="border: none;"></iframe>
+[Download CV (PDF)](cv_nov_27_26.pdf){.btn .btn-primary}
